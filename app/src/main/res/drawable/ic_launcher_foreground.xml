@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+  <!-- Background -->
+  <path
+      android:pathData="M0,0h108v108h-108z"
+      android:fillColor="#1D9E75"/>
+  <!-- Pill cross -->
+  <path
+      android:pathData="M68,44H64V40C64,37.79 62.21,36 60,36H48C45.79,36 44,37.79 44,40V44H40C37.79,44 36,45.79 36,48V60C36,62.21 37.79,64 40,64H44V68C44,70.21 45.79,72 48,72H60C62.21,72 64,70.21 64,68V64H68C70.21,64 72,62.21 72,60V48C72,45.79 70.21,44 68,44ZM60,64H48V56H40V52H48V44H60V52H68V56H60V64Z"
+      android:fillColor="#FFFFFF"/>
+</vector>

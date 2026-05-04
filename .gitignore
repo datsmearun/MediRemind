@@ -1,0 +1,23 @@
+# Android
+build/
+.gradle/
+local.properties
+*.aab
+*.apk
+*.keystore
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Gradle
+gradle/wrapper/gradle-8.6-bin.zip
+gradle-8.6/
+gradle-7.5.1/
+gradle.zip
+
+# Screenshots
+screenshot1.png
+screenshots.md
+testers.csv
